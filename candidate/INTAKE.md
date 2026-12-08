@@ -47,3 +47,15 @@ Revert to seed `9ee46c1` EFI + BootFS pins in `pins/SHA256SUMS` prior to CONSOLI
 ## Next
 
 When AURUM product evidence lands **or** rows are formally BLOCKED, open a real `git worktree` under this directory and cherry-pick listed increments into an isolated branch for Chapter-31 prep.
+
+## Worktree opened
+
+| Field | Value |
+|-------|--------|
+| Path | `candidate/native` |
+| Branch | `consolidatio-candidate` |
+| HEAD | `322b23d` |
+| Base | cherry-picked tip of CONSOLIDATIO Native commit (not blind merge) |
+
+Meta docs backup: `backups/consolidatio-meta-20261208T0903Z.tgz`  
+Universalis prisma-core tip: `e434ff0`
