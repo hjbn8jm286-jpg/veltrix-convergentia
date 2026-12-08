@@ -1,6 +1,11 @@
 Veltrix-Native/
+candidate/native/
+persona-core
+prisma-core
+backups/
 target/
 **/target/
 esp/
 .DS_Store
 host-packages/
+README.md

@@ -1,0 +1,10 @@
+LIGHT_VTX_BOOT_OK
+vmail fed status
+vmail-fed: online=0 bound=0 auth_ok=0 mls=UNAVAILABLE(E_NOSYS) contacts=0 pending=0 sent=0 inbox=0 auth_denies=0 restarts=0
+veltrix> 
+LIGHT_FED_PARTIAL
+vtx status
+vtx: version=0.0.1 env=VTX-TEST-ISOLATED live_market=0 accounts=1 assets=0 wallets=0 txs=0 audit_seq=1 snap_gen=1
+veltrix> 
+LIGHT_VTX_LIVE_MARKET_OFF_OK
+LIGHT_SURFACES_OK
