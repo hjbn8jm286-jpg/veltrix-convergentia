@@ -2,6 +2,7 @@
 
 Date opened: 2026-12-08  
 Program: VELTRIX OS — CONVERGENTIA consolidation  
+Phase: **INTEGRATION STANDBY** (dev close accepted) — see `docs/INTEGRATION-STANDBY.md`  
 `production_clearance=false` · `live_market=0`
 
 ## Frozen baseline (protect)
@@ -28,8 +29,8 @@ Additive opcodes only via **new `abi_rev`**. Never redefine existing tag semanti
 | Baseline freeze | **OPEN→PASS** this packet |
 | Persona GRANT_REVOKE | PASS (abi5) |
 | Prisma portable APPEND/GRANT/REVOKE/RECOVER | PASS (abi4) |
-| AURUM product wire evidence | HANDOFF published; product rows **BLOCKED** (`docs/AURUM-EVIDENCE-BOARD.md`) |
-| Bridge | **BRIDGE_BLOCKED** (recheck 2026-12-08 still no route) |
+| AURUM product wire evidence | **BLOCKED** — #200/#205/@9fae462 seen but **not pin-applicable** (`docs/AURUM-EVIDENCE-BOARD.md`) |
+| Bridge | **BRIDGE_BLOCKED** — await authorized real node; no mock; no spam re-probe |
 | VTX / VHub honesty | PASS — hub task E_NOSYS; VTX IPC 17–19 freeze + `live_market=0`; light guest `LIGHT_SURFACES_OK` |
 | V-Lens meeting adapter contract | DRAFT — `docs/VLENS-MEETING-ADAPTER.md` (no second MeetingService) |
 | Unified candidate worktree | OPENED — `candidate/INTAKE.md` (cherry-pick log; no blind merge) |

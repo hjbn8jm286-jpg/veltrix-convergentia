@@ -5,27 +5,23 @@ Target historically cited: `192.168.64.3`
 
 ## Verdict
 
-**BRIDGE_BLOCKED**
+**BRIDGE_BLOCKED** (INTEGRATION STANDBY — retained)
 
-Do **not** inherit historical PASS. Re-probes on 2026-12-08 (open + afternoon recheck):
+Do **not** inherit historical PASS. Do **not** build a mock substitute for the real node.  
+Do **not** run pointless continuous re-probes while the node stays dark.
 
-| Check | Result |
-|-------|--------|
-| ICMP ping | No route to host / 100% loss |
-| TCP 22 | Closed / no route |
-| SSH BatchMode | `No route to host` |
+Last known re-probes (2026-12-08): ICMP/SSH to `192.168.64.3` → no route.
 
-## When node returns
+## When an authorized real node returns
 
 Re-verify using existing MedCore Bridge scripts **read-only** (never edit MedCore):
 
-1. IP / reachability  
-2. SSH + host key  
-3. Gate open  
-4. Restricted exec  
-5. Result return  
-6. Gate close  
-7. Stale credential reject  
+1. Actual connect (IP / SSH / host key)  
+2. Gate open  
+3. Restricted task exec  
+4. Result return  
+5. Gate close  
+6. Credential revoke / stale reject  
 
 Record fresh evidence under `reports/` and flip this board only with that packet.
 

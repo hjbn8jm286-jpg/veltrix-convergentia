@@ -1,7 +1,7 @@
 # Chapter-31 / soak / VERITAS — CONSOLIDATIO gate
 
 Date: 2026-12-08  
-Verdict: **BLOCKED — do not claim Chapter-31 PASS**
+Verdict: **BLOCKED — INTEGRATION STANDBY; do not claim Chapter-31 PASS**
 
 ## Entry requirements (all required)
 
