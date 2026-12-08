@@ -30,7 +30,7 @@ Additive opcodes only via **new `abi_rev`**. Never redefine existing tag semanti
 | Prisma portable APPEND/GRANT/REVOKE/RECOVER | PASS (abi4) |
 | AURUM product wire evidence | HANDOFF published; product rows **BLOCKED** (`docs/AURUM-EVIDENCE-BOARD.md`) |
 | Bridge | **BRIDGE_BLOCKED** (recheck 2026-12-08 still no route) |
-| VTX / VHub honesty | PASS — hub task E_NOSYS; VTX IPC 17–19 freeze + `live_market=0` |
+| VTX / VHub honesty | PASS — hub task E_NOSYS; VTX IPC 17–19 freeze + `live_market=0`; light guest `LIGHT_SURFACES_OK` |
 | V-Lens meeting adapter contract | DRAFT — `docs/VLENS-MEETING-ADAPTER.md` (no second MeetingService) |
 | Unified candidate worktree | OPENED — `candidate/INTAKE.md` (cherry-pick log; no blind merge) |
 | Chapter-31 HYBRID/NATIVE/Charter | **BLOCKED** — `docs/CHAPTER-31-STATUS.md` |
