@@ -1,0 +1,323 @@
+warning: constant `VIRTIO_SND_R_PCM_RELEASE` is never used
+  --> crates/virtio/src/sound.rs:61:7
+   |
+61 | const VIRTIO_SND_R_PCM_RELEASE: u32 = 0x0103;
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `veltrix-virtio` (lib) generated 1 warning
+   Compiling veltrix-kernel v0.0.5 (/Users/dangzihao/Veltrix-Convergentia/Veltrix-Native/kernel)
+warning: unused import: `shm_live_counts`
+  --> kernel/src/awakening_tests.rs:19:5
+   |
+19 |     shm_live_counts,
+   |     ^^^^^^^^^^^^^^^
+   |
+help: if this is a test module, consider adding a `#[cfg(test)]` to the containing module
+  --> kernel/src/main.rs:16:1
+   |
+16 | mod awakening_tests;
+   | ^^^^^^^^^^^^^^^^^^^^
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `EXT_PROCS_SPAWNED`
+  --> kernel/src/foundation_tests.rs:10:47
+   |
+10 |     grant_service_authority, shm_live_counts, EXT_PROCS_SPAWNED, SHM_CREATED, SHM_RECLAIMED,
+   |                                               ^^^^^^^^^^^^^^^^^
+   |
+help: if this is a test module, consider adding a `#[cfg(test)]` to the containing module
+  --> kernel/src/main.rs:18:1
+   |
+18 | mod foundation_tests;
+   | ^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused variable: `pmm_baseline`
+   --> kernel/src/foundation_tests.rs:335:9
+    |
+335 |     let pmm_baseline = PhysAllocator::free_pages();
+    |         ^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_pmm_baseline`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `print_u64` is never used
+   --> kernel/src/awakening_tests.rs:397:4
+    |
+397 | fn print_u64(v: u64) {
+    |    ^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: static `CONC_BLK_A_OK` is never used
+  --> kernel/src/foundation_tests.rs:34:8
+   |
+34 | static CONC_BLK_A_OK: AtomicBool = AtomicBool::new(false);
+   |        ^^^^^^^^^^^^^
+
+warning: static `CONC_BLK_B_OK` is never used
+  --> kernel/src/foundation_tests.rs:35:8
+   |
+35 | static CONC_BLK_B_OK: AtomicBool = AtomicBool::new(false);
+   |        ^^^^^^^^^^^^^
+
+warning: static `CONC_SCRATCH_LBA` is never used
+  --> kernel/src/foundation_tests.rs:36:8
+   |
+36 | static CONC_SCRATCH_LBA: AtomicU32 = AtomicU32::new(0);
+   |        ^^^^^^^^^^^^^^^^
+
+warning: function `blk_worker_a` is never used
+  --> kernel/src/foundation_tests.rs:38:4
+   |
+38 | fn blk_worker_a(_arg: usize) {
+   |    ^^^^^^^^^^^^
+
+warning: function `blk_worker_b` is never used
+  --> kernel/src/foundation_tests.rs:58:4
+   |
+58 | fn blk_worker_b(_arg: usize) {
+   |    ^^^^^^^^^^^^
+
+warning: function `test_uefi_stack_and_ownership_audit` is never used
+  --> kernel/src/foundation_tests.rs:78:4
+   |
+78 | fn test_uefi_stack_and_ownership_audit(boot_sp: usize) -> bool {
+   |    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: function `test_asid_wrap_tlb_consistency` is never used
+  --> kernel/src/foundation_tests.rs:94:4
+   |
+94 | fn test_asid_wrap_tlb_consistency() -> bool {
+   |    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: function `test_f01_virtio_block` is never used
+   --> kernel/src/foundation_tests.rs:140:4
+    |
+140 | fn test_f01_virtio_block() -> bool {
+    |    ^^^^^^^^^^^^^^^^^^^^^
+
+warning: static `PERSISTENT_VFS_PID` is never used
+   --> kernel/src/foundation_tests.rs:329:12
+    |
+329 | static mut PERSISTENT_VFS_PID: u32 = 0;
+    |            ^^^^^^^^^^^^^^^^^^
+
+warning: static `PERSISTENT_INIT_PID` is never used
+   --> kernel/src/foundation_tests.rs:330:12
+    |
+330 | static mut PERSISTENT_INIT_PID: u32 = 0;
+    |            ^^^^^^^^^^^^^^^^^^^
+
+warning: function `run_foundation_suite` is never used
+   --> kernel/src/foundation_tests.rs:332:8
+    |
+332 | pub fn run_foundation_suite(boot_sp: usize) -> bool {
+    |        ^^^^^^^^^^^^^^^^^^^^
+
+warning: function `launch_interactive_shell` is never used
+   --> kernel/src/foundation_tests.rs:638:8
+    |
+638 | pub fn launch_interactive_shell() -> ! {
+    |        ^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: function `print_u64` is never used
+   --> kernel/src/foundation_tests.rs:727:4
+    |
+727 | fn print_u64(v: u64) {
+    |    ^^^^^^^^^
+
+warning: static `ELF_WORKER_A` is never used
+  --> kernel/src/life_tests.rs:15:8
+   |
+15 | static ELF_WORKER_A: &[u8] = include_bytes!("../../userspace/target/aarch64-unknown-none/release/u_worker_a");
+   |        ^^^^^^^^^^^^
+
+warning: static `ELF_WORKER_B` is never used
+  --> kernel/src/life_tests.rs:16:8
+   |
+16 | static ELF_WORKER_B: &[u8] = include_bytes!("../../userspace/target/aarch64-unknown-none/release/u_worker_b");
+   |        ^^^^^^^^^^^^
+
+warning: static `ELF_FAULT_KREAD` is never used
+  --> kernel/src/life_tests.rs:17:8
+   |
+17 | static ELF_FAULT_KREAD: &[u8] = include_bytes!("../../userspace/target/aarch64-unknown-none/release/u_fault_kread");
+   |        ^^^^^^^^^^^^^^^
+
+warning: static `ELF_FAULT_KWRITE` is never used
+  --> kernel/src/life_tests.rs:18:8
+   |
+18 | static ELF_FAULT_KWRITE: &[u8] = include_bytes!("../../userspace/target/aarch64-unknown-none/release/u_fault_kwrite");
+   |        ^^^^^^^^^^^^^^^^
+
+warning: static `ELF_FAULT_PRIV` is never used
+  --> kernel/src/life_tests.rs:19:8
+   |
+19 | static ELF_FAULT_PRIV: &[u8] = include_bytes!("../../userspace/target/aarch64-unknown-none/release/u_fault_priv");
+   |        ^^^^^^^^^^^^^^
+
+warning: static `ELF_FAULT_NULL` is never used
+  --> kernel/src/life_tests.rs:20:8
+   |
+20 | static ELF_FAULT_NULL: &[u8] = include_bytes!("../../userspace/target/aarch64-unknown-none/release/u_fault_null");
+   |        ^^^^^^^^^^^^^^
+
+warning: static `ELF_FAULT_WX` is never used
+  --> kernel/src/life_tests.rs:21:8
+   |
+21 | static ELF_FAULT_WX: &[u8] = include_bytes!("../../userspace/target/aarch64-unknown-none/release/u_fault_wx");
+   |        ^^^^^^^^^^^^
+
+warning: static `ELF_FAULT_BADPTR` is never used
+  --> kernel/src/life_tests.rs:22:8
+   |
+22 | static ELF_FAULT_BADPTR: &[u8] = include_bytes!("../../userspace/target/aarch64-unknown-none/release/u_fault_badptr");
+   |        ^^^^^^^^^^^^^^^^
+
+warning: static `KERNEL_CANARY` is never used
+  --> kernel/src/life_tests.rs:24:8
+   |
+24 | static KERNEL_CANARY: AtomicU64 = AtomicU64::new(0xDEAD_BEEF_CAFE_BABE);
+   |        ^^^^^^^^^^^^^
+
+warning: static `KT_COUNT_A` is never used
+  --> kernel/src/life_tests.rs:25:8
+   |
+25 | static KT_COUNT_A: AtomicU64 = AtomicU64::new(0);
+   |        ^^^^^^^^^^
+
+warning: static `KT_COUNT_B` is never used
+  --> kernel/src/life_tests.rs:26:8
+   |
+26 | static KT_COUNT_B: AtomicU64 = AtomicU64::new(0);
+   |        ^^^^^^^^^^
+
+warning: static `KT_INTERLEAVE` is never used
+  --> kernel/src/life_tests.rs:27:8
+   |
+27 | static KT_INTERLEAVE: AtomicU64 = AtomicU64::new(0);
+   |        ^^^^^^^^^^^^^
+
+warning: static `KT_LAST_WHO` is never used
+  --> kernel/src/life_tests.rs:28:8
+   |
+28 | static KT_LAST_WHO: AtomicU64 = AtomicU64::new(0);
+   |        ^^^^^^^^^^^
+
+warning: static `KT_WAKE_VAL` is never used
+  --> kernel/src/life_tests.rs:29:8
+   |
+29 | static KT_WAKE_VAL: AtomicU64 = AtomicU64::new(0);
+   |        ^^^^^^^^^^^
+
+warning: static `KT_SLEPT_MS` is never used
+  --> kernel/src/life_tests.rs:30:8
+   |
+30 | static KT_SLEPT_MS: AtomicU64 = AtomicU64::new(0);
+   |        ^^^^^^^^^^^
+
+warning: function `kthread_spin` is never used
+  --> kernel/src/life_tests.rs:32:4
+   |
+32 | fn kthread_spin(who: usize) {
+   |    ^^^^^^^^^^^^
+
+warning: function `kthread_sleep_wake` is never used
+  --> kernel/src/life_tests.rs:50:4
+   |
+50 | fn kthread_sleep_wake(_arg: usize) {
+   |    ^^^^^^^^^^^^^^^^^^
+
+warning: function `run_life_suite` is never used
+  --> kernel/src/life_tests.rs:61:8
+   |
+61 | pub fn run_life_suite() -> bool {
+   |        ^^^^^^^^^^^^^^
+
+warning: function `expect_el0_fault` is never used
+   --> kernel/src/life_tests.rs:275:4
+    |
+275 | fn expect_el0_fault(name: &str, elf: &[u8], arg0: u64) -> bool {
+    |    ^^^^^^^^^^^^^^^^
+
+warning: function `build_test_elf` is never used
+   --> kernel/src/life_tests.rs:285:4
+    |
+285 | fn build_test_elf(entry: u64, vaddr: u64, flags: u32) -> [u8; 256] {
+    |    ^^^^^^^^^^^^^^
+
+warning: function `build_overlap_elf` is never used
+   --> kernel/src/life_tests.rs:310:4
+    |
+310 | fn build_overlap_elf() -> [u8; 320] {
+    |    ^^^^^^^^^^^^^^^^^
+
+warning: function `print_u64` is never used
+   --> kernel/src/life_tests.rs:342:4
+    |
+342 | fn print_u64(v: u64) {
+    |    ^^^^^^^^^
+
+warning: function `print_hex` is never used
+   --> kernel/src/life_tests.rs:360:4
+    |
+360 | fn print_hex(v: u64) {
+    |    ^^^^^^^^^
+
+warning: static `ELF_SVC_KV` is never used
+  --> kernel/src/nexus_tests.rs:20:8
+   |
+20 | static ELF_SVC_KV: &[u8] =
+   |        ^^^^^^^^^^
+
+warning: static `ELF_SVC_ECHO` is never used
+  --> kernel/src/nexus_tests.rs:22:8
+   |
+22 | static ELF_SVC_ECHO: &[u8] =
+   |        ^^^^^^^^^^^^
+
+warning: static `ELF_SVC_FAULTY` is never used
+  --> kernel/src/nexus_tests.rs:24:8
+   |
+24 | static ELF_SVC_FAULTY: &[u8] =
+   |        ^^^^^^^^^^^^^^
+
+warning: static `ELF_CLIENT` is never used
+  --> kernel/src/nexus_tests.rs:26:8
+   |
+26 | static ELF_CLIENT: &[u8] =
+   |        ^^^^^^^^^^
+
+warning: static `ELF_UNPRIV` is never used
+  --> kernel/src/nexus_tests.rs:28:8
+   |
+28 | static ELF_UNPRIV: &[u8] =
+   |        ^^^^^^^^^^
+
+warning: static `ELF_RECOVERY` is never used
+  --> kernel/src/nexus_tests.rs:30:8
+   |
+30 | static ELF_RECOVERY: &[u8] =
+   |        ^^^^^^^^^^^^
+
+warning: function `spawn_with_svc_rights` is never used
+  --> kernel/src/nexus_tests.rs:34:4
+   |
+34 | fn spawn_with_svc_rights(name: &str, elf: &[u8], svc_rights: u32) -> Result<u32, SpawnError> {
+   |    ^^^^^^^^^^^^^^^^^^^^^
+
+warning: function `run_nexus_suite` is never used
+  --> kernel/src/nexus_tests.rs:46:8
+   |
+46 | pub fn run_nexus_suite() -> bool {
+   |        ^^^^^^^^^^^^^^^
+
+warning: function `print_u64` is never used
+   --> kernel/src/nexus_tests.rs:191:4
+    |
+191 | fn print_u64(v: u64) {
+    |    ^^^^^^^^^
+
+warning: `veltrix-kernel` (bin "veltrix-kernel") generated 49 warnings (run `cargo fix --bin "veltrix-kernel" -p veltrix-kernel` to apply 3 suggestions)
+    Finished `release` profile [optimized] target(s) in 0.76s

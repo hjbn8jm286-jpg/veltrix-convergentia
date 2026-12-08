@@ -1,0 +1,11 @@
+app launch /bin/u_prisma_svc_probe
+[prisma-svc-probe] ping-ok
+[prisma-svc-probe] stat-ok
+[prisma-svc-probe] create-ok
+[prisma-svc-probe] read-ok
+[prisma-svc-probe] verify-ok
+[prisma-svc-probe] neg-badcap-ok
+[prisma-svc-probe] OK
+[v_shell] ran /bin/u_prisma_svc_probe pid=22 exit=0 faulted=0
+veltrix> 
+PRISMA_SVC_OK

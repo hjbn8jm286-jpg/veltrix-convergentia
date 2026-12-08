@@ -1,0 +1,167 @@
+{
+  "project": "VELTRIX OS CONVERGENTIA",
+  "verified_at": "2026-12-08T09:05:00+00:00",
+  "integration_owner": "cursor",
+  "program": "CONSOLIDATIO",
+  "production_clearance": false,
+  "live_market": 0,
+  "workspace": "/Users/dangzihao/Veltrix-Convergentia",
+  "catalog": "prisma=4,persona=5,hub=2",
+  "evidence": {
+    "efi_sha256": "fec828b4a221703e06e39c95c51563e60e1ef81f99f4b537a44594c677a42a2e",
+    "bootfs_sha256": "61faf39f60075aa1ba28e35a0ef8d8fff20cebf86e05a33d967c5619a86bbaa3",
+    "runtime": [
+      "MEMORIA_OK",
+      "PRISMA_SVC_OK",
+      "PRISMA_PORTABLE_OK",
+      "UNITAS_PRISMA_CLIENT_OK",
+      "PERSONA_SVC_OK",
+      "UNITAS_PERSONA_CLIENT_OK",
+      "HUB_SVC_OK",
+      "SMOKE_OK",
+      "BRIDGE_BLOCKED"
+    ],
+    "reports": [
+      "reports/smoke-consolidatio-20261208.txt",
+      "reports/prisma-portable-runtime-20261208.txt",
+      "reports/persona-abi5-runtime-20261208.txt",
+      "reports/hub-honesty-20261208.txt",
+      "reports/bridge-blocked-20261208.txt"
+    ]
+  },
+  "native": {
+    "path": "/Users/dangzihao/Veltrix-Convergentia/Veltrix-Native",
+    "branch": "convergentia-integration",
+    "head": "9ee46c1cce782a1d7013b942907c3cf4b82b7b20",
+    "short": "9ee46c1",
+    "seed": "git worktree from Veltrix-Universalis/vos-guest @ 9ee46c1",
+    "dirty_at_create": 0,
+    "services_added": [
+      "veltrix.prisma",
+      "veltrix.persona",
+      "veltrix.hub"
+    ],
+    "abi": {
+      "prisma": 4,
+      "persona": 5,
+      "hub": 2
+    }
+  },
+  "host_packages": {
+    "source_repo": "/Users/dangzihao/Veltrix-Universalis",
+    "source_commit": "13929d8",
+    "archived": [
+      "prisma-core",
+      "persona-core",
+      "docs"
+    ]
+  },
+  "sources": [
+    {
+      "id": "PURITAS_MAINTENANCE",
+      "path": "/Users/dangzihao/Veltrix-Puritas/Veltrix-Native",
+      "ref": "puritas-maintenance",
+      "head": "3059e68",
+      "policy": "read-only-protect; never modify in place"
+    },
+    {
+      "id": "PURITAS_CHECKOUT",
+      "path": "/Users/dangzihao/Veltrix-Puritas/Veltrix-Native",
+      "branch": "aurum-vox",
+      "head": "9fed4a6",
+      "note": "ABI lacks SYS_ANON_MAP/UNMAP 74/75; Native Prisma/Persona BLOCKED on this tip"
+    },
+    {
+      "id": "HORIZON",
+      "path": "/Users/dangzihao/Veltrix-Horizon-Continue/Veltrix-Native",
+      "branch": "horizon-0.3.0",
+      "head": "12237cc"
+    },
+    {
+      "id": "SOVEREIGNTY",
+      "path": "/Users/dangzihao/Veltrix-Sovereignty/Veltrix-Native",
+      "branch": "sovereignty-0.4.0",
+      "head": "0780fc4"
+    },
+    {
+      "id": "UNIVERSALIS_HOST",
+      "path": "/Users/dangzihao/Veltrix-Universalis",
+      "branch": "universalis-0.0.1",
+      "head": "13929d8"
+    },
+    {
+      "id": "UNIVERSALIS_GUEST",
+      "path": "/Users/dangzihao/Veltrix-Universalis/vos-guest",
+      "branch": "universalis-guest",
+      "head": "9ee46c1",
+      "note": "seed; untracked reports only in origin tree — not copied"
+    },
+    {
+      "id": "VOS_PURITAS_INTEGRATION",
+      "path": "/Users/dangzihao/Veltrix-Universalis/vos-puritas-integration",
+      "head": "3059e68",
+      "policy": "diff-reference-only; do not overwrite"
+    },
+    {
+      "id": "AURUM_CONFLUENTIA",
+      "path": "/Users/dangzihao/Veltrix-Puritas/aurum-confluentia",
+      "head": "0342f36",
+      "note": "SYNCHRONIA evidence tip; Hub #170; product evidence BLOCKED this round"
+    },
+    {
+      "id": "AURUM_UNITAS",
+      "path": "/Users/dangzihao/Veltrix-Puritas/aurum-unitas",
+      "branch": "aurum-unitas",
+      "head": "9b5adda",
+      "note": "product side; see docs/AURUM-EVIDENCE-BOARD.md formal BLOCKED rows"
+    },
+    {
+      "id": "CONGRESSUS",
+      "path": "/Users/dangzihao/Veltrix-Congressus/Veltrix-Native",
+      "branch": "congressus-0.0.6",
+      "head": "a004ec6",
+      "policy": "dirty-tree; read-only reference"
+    },
+    {
+      "id": "MERCATUS",
+      "path": "/Users/dangzihao/Veltrix-Mercatus/Veltrix-Native",
+      "branch": "vtx-mercatus",
+      "head": "5365c00",
+      "policy": "dirty-tree; read-only reference"
+    },
+    {
+      "id": "FEDERATION",
+      "path": "/Users/dangzihao/Documents/ChatGPT/veltrix-federation",
+      "branch": "phase6-treaty",
+      "head": "3320691",
+      "policy": "read-only"
+    },
+    {
+      "id": "BRIDGE",
+      "path": "/Users/dangzihao/Documents/ChatGPT/MedCore/Veltrix-Bridge",
+      "branch": "feature/windows-avalonia",
+      "head": "5126c4f",
+      "policy": "read-only; never modify MedCore; runtime BRIDGE_BLOCKED 2026-12-08"
+    },
+    {
+      "id": "GENESIS_DAY",
+      "path": "/Users/dangzihao/Veltrix-Genesis-Day/Veltrix-Native",
+      "branch": "genesis-day-preview",
+      "head": "5365c00"
+    },
+    {
+      "id": "VERITAS",
+      "path": "/Users/dangzihao/Veltrix-Veritas",
+      "policy": "non-git audit workspace; do not disturb"
+    }
+  ],
+  "forbidden": [
+    "modify puritas-maintenance in place",
+    "overwrite dirty Agent worktrees",
+    "blind-merge all branches",
+    "claim production_clearance",
+    "set live_market != 0",
+    "modify MedCore",
+    "claim Chapter-31 PASS without business-loop evidence"
+  ]
+}

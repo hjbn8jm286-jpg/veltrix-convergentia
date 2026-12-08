@@ -1,0 +1,59 @@
+=== test_prisma_svc.py ===
+app launch /bin/u_prisma_svc_probe
+[prisma-svc-probe] ping-ok
+[prisma-svc-probe] stat-ok
+[prisma-svc-probe] create-ok
+[prisma-svc-probe] read-ok
+[prisma-svc-probe] verify-ok
+[prisma-svc-probe] neg-badcap-ok
+[prisma-svc-probe] OK
+[v_shell] ran /bin/u_prisma_svc_probe pid=23 exit=0 faulted=0
+veltrix> 
+PRISMA_SVC_OK
+PASS test_prisma_svc.py
+=== test_unitas_prisma_client.py ===
+app launch /bin/u_unitas_prisma_client
+[unitas-prisma] ping-ok abi=2
+[unitas-prisma] create-ok payload
+[unitas-prisma] doc-read-ok prisma=1 backend=veltrix.prisma
+[unitas-prisma] verify-ok
+[unitas-prisma] OK
+[v_shell] ran /bin/u_unitas_prisma_client pid=23 exit=0 faulted=0
+veltrix> 
+UNITAS_PRISMA_CLIENT_OK
+PASS test_unitas_prisma_client.py
+=== test_persona_svc.py ===
+app launch /bin/u_persona_svc_probe
+[persona-svc-probe] ping-ok
+[persona-svc-probe] stat-ok
+[persona-svc-probe] loop-ok
+[persona-svc-probe] resume-ok
+[persona-svc-probe] neg-badcap-ok
+[persona-svc-probe] neg-nosys-ok
+[persona-svc-probe] OK
+[v_shell] ran /bin/u_persona_svc_probe pid=23 exit=0 faulted=0
+veltrix> 
+PERSONA_SVC_OK
+PASS test_persona_svc.py
+=== test_unitas_persona_client.py ===
+app launch /bin/u_unitas_persona_client
+[unitas-persona] ping-ok abi=2
+[unitas-persona] loop-ok path=/data/unitas-persona.state
+[unitas-persona] resume-ok runtime=veltrix.persona
+[unitas-persona] OK
+[v_shell] ran /bin/u_unitas_persona_client pid=23 exit=0 faulted=0
+veltrix> 
+UNITAS_PERSONA_CLIENT_OK
+PASS test_unitas_persona_client.py
+=== test_hub_svc.py ===
+app launch /bin/u_hub_svc_probe
+[hub-svc-probe] ping-ok
+[hub-svc-probe] stat-ok
+[hub-svc-probe] authority-ok host-mcp
+[hub-svc-probe] neg-nosys-ok
+[hub-svc-probe] OK
+[v_shell] ran /bin/u_hub_svc_probe pid=23 exit=0 faulted=0
+veltrix> 
+HUB_SVC_OK
+PASS test_hub_svc.py
+SMOKE_OK

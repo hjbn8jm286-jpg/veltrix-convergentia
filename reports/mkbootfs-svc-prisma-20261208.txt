@@ -1,0 +1,1 @@
+[mkbootfs] wrote /Users/dangzihao/Veltrix-Convergentia/Veltrix-Native/target/disks/bootfs.img (74 entries, 8857/40960 sectors used)

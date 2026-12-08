@@ -1,0 +1,10 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/mercatus_suite.rs (/Users/dangzihao/Veltrix-Universalis/vos-guest/target/debug/build/veltrix-vtx/3af052d25cc460f8/out/mercatus_suite-3af052d25cc460f8)
+
+running 3 tests
+test m1_rejects_prompt_only_fake_bot_and_enforces_live_market_off ... ok
+test m1_m2_static_zero_float_audit_on_mercatus_and_passport ... ok
+test m1_m2_three_funding_modes_passport_budget_exhaustion_revocation_and_refund ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

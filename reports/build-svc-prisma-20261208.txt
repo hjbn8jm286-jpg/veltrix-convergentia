@@ -1,0 +1,82 @@
+   Compiling typenum v1.20.1
+   Compiling version_check v0.9.5
+   Compiling subtle v2.6.1
+   Compiling cmov v0.5.4
+   Compiling cfg-if v1.0.5
+   Compiling semver v1.0.28
+   Compiling cpufeatures v0.3.1
+   Compiling rand_core v0.10.1
+   Compiling libc v0.2.191
+   Compiling syn v2.0.119
+   Compiling cpubits v0.1.1
+   Compiling libcrux-intrinsics v0.0.10
+   Compiling base64ct v1.8.3
+   Compiling rand v0.10.4
+   Compiling cpufeatures v0.2.17
+   Compiling signature v2.2.0
+   Compiling libcrux-secrets v0.0.8
+   Compiling ctutils v0.4.8
+   Compiling rustc_version v0.4.1
+   Compiling generic-array v0.14.7
+   Compiling libcrux-sha3 v0.0.12
+   Compiling opaque-debug v0.3.1
+   Compiling rand_core v0.6.4
+   Compiling password-hash v0.5.0
+   Compiling curve25519-dalek v5.1.0
+   Compiling curve25519-dalek v4.1.3
+   Compiling libcrux-traits v0.0.10
+   Compiling ed25519 v2.2.3
+   Compiling signature v3.0.0
+   Compiling veltrix-abi v0.0.5 (/Users/dangzihao/Veltrix-Convergentia/Veltrix-Native/crates/abi)
+   Compiling hybrid-array v0.4.15
+   Compiling ed25519 v3.0.0
+   Compiling log v0.4.35
+   Compiling veltrix-vtx v0.0.1 (/Users/dangzihao/Veltrix-Convergentia/Veltrix-Native/crates/vtx)
+   Compiling libveltrix v0.0.5 (/Users/dangzihao/Veltrix-Convergentia/Veltrix-Native/userspace/libveltrix)
+   Compiling crypto-common v0.2.2
+   Compiling block-buffer v0.12.1
+   Compiling inout v0.2.6
+   Compiling digest v0.11.3
+   Compiling cipher v0.5.2
+   Compiling universal-hash v0.6.1
+   Compiling polyval v0.7.3
+   Compiling libcrux-platform v0.0.4
+   Compiling aead v0.6.1
+   Compiling chacha20 v0.10.2
+   Compiling ghash v0.6.0
+   Compiling ctr v0.10.1
+   Compiling aes v0.9.4
+   Compiling poly1305 v0.9.1
+   Compiling sha2 v0.11.3
+   Compiling hmac v0.13.0
+   Compiling chacha20poly1305 v0.11.0
+   Compiling vlens-vos-entity-protocol v0.0.3 (/Users/dangzihao/Veltrix-Convergentia/Veltrix-Native/userspace/vlens-entity-protocol)
+   Compiling hkdf v0.13.0
+   Compiling aes-gcm v0.11.1
+   Compiling zeroize_derive v1.5.0
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling inout v0.1.4
+   Compiling universal-hash v0.5.1
+   Compiling aead v0.5.2
+   Compiling digest v0.10.7
+   Compiling poly1305 v0.8.0
+   Compiling sha2 v0.10.9
+   Compiling hmac v0.12.1
+   Compiling blake2 v0.10.6
+   Compiling zeroize v1.9.2
+   Compiling hkdf v0.12.4
+   Compiling argon2 v0.5.3
+   Compiling cipher v0.4.4
+   Compiling hpke-rs-crypto v0.8.0
+   Compiling hpke-rs v0.8.1
+   Compiling chacha20 v0.9.1
+   Compiling chacha20poly1305 v0.10.1
+   Compiling ed25519-dalek v3.0.0
+   Compiling x25519-dalek v3.0.0
+   Compiling ed25519-dalek v2.2.0
+   Compiling veltrix-federation-sdk v0.0.5 (/Users/dangzihao/Veltrix-Convergentia/Veltrix-Native/crates/federation-sdk)
+   Compiling prisma-core v0.0.1 (/Users/dangzihao/Veltrix-Convergentia/prisma-core)
+   Compiling persona-core v0.0.2 (/Users/dangzihao/Veltrix-Convergentia/persona-core)
+   Compiling veltrix-user-apps v0.0.5 (/Users/dangzihao/Veltrix-Convergentia/Veltrix-Native/userspace/apps)
+    Finished `release` profile [optimized] target(s) in 7.24s

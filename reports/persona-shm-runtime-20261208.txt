@@ -1,0 +1,11 @@
+app launch /bin/u_persona_svc_probe
+[persona-svc-probe] ping-ok
+[persona-svc-probe] stat-ok
+[persona-svc-probe] loop-ok
+[persona-svc-probe] resume-ok
+[persona-svc-probe] neg-badcap-ok
+[persona-svc-probe] neg-nosys-ok
+[persona-svc-probe] OK
+[v_shell] ran /bin/u_persona_svc_probe pid=22 exit=0 faulted=0
+veltrix> 
+PERSONA_SVC_OK

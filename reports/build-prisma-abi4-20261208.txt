@@ -1,0 +1,4 @@
+   Compiling prisma-core v0.0.1 (/Users/dangzihao/Veltrix-Convergentia/prisma-core)
+   Compiling persona-core v0.0.2 (/Users/dangzihao/Veltrix-Convergentia/persona-core)
+   Compiling veltrix-user-apps v0.0.5 (/Users/dangzihao/Veltrix-Convergentia/Veltrix-Native/userspace/apps)
+    Finished `release` profile [optimized] target(s) in 1.66s

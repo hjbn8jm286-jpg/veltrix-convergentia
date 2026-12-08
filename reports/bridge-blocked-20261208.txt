@@ -1,0 +1,5 @@
+BRIDGE_BLOCKED 2026-12-08
+target=192.168.64.3
+ping=no_route
+ssh=no_route
+do_not_inherit_historical_PASS=1

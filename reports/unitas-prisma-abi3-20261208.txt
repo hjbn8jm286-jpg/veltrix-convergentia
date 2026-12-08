@@ -1,0 +1,11 @@
+app launch /bin/u_unitas_prisma_client
+[unitas-prisma] ping-ok abi=3
+[unitas-prisma] create-ok payload
+[unitas-prisma] doc-read-ok prisma=1 backend=veltrix.prisma
+[unitas-prisma] replace-ok
+[unitas-prisma] doc-read-v2-ok
+[unitas-prisma] verify-ok
+[unitas-prisma] OK
+[v_shell] ran /bin/u_unitas_prisma_client pid=23 exit=0 faulted=0
+veltrix> 
+UNITAS_PRISMA_CLIENT_OK

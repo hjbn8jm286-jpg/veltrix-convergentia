@@ -1,0 +1,52 @@
+bytes=11
+prisma: integrity check failed
+created /Users/dangzihao/Veltrix-Universalis/vos-guest/target/memoria/host-kdf2.prsm kdf=2
+imported 31dc1019a78c25d8b499205535b8af11
+mem
+PMM: total=523264 KiB used=12276 KiB free=510988 KiB (pages=127747/130816)
+SHM: objects=0 pages=0 | active procs=16 threads=16
+veltrix> 
+app launch /bin/u_memoria
+[memoria] OK
+[v_shell] ran /bin/u_memoria pid=20 exit=0 faulted=0
+veltrix> 
+app launch /bin/u_memoria
+[memoria] OK
+[v_shell] ran /bin/u_memoria pid=21 exit=0 faulted=0
+veltrix> 
+app launch /bin/u_memoria_stale
+[memoria] stale-read
+[exc] EL0_FAULT ec=36 far=0x0000000010000000 elr=0x000000000040004c
+[sched] FAULT_ISOLATED pid=22 proc=u_memoria_stale ec=36
+[v_shell] ran /bin/u_memoria_stale pid=22 exit=-1 faulted=1
+veltrix> 
+app launch /bin/u_memoria_foreign
+[memoria] foreign-read
+[exc] EL0_FAULT ec=36 far=0x0000000010000000 elr=0x000000000040001c
+[sched] FAULT_ISOLATED pid=23 proc=u_memoria_foreign ec=36
+[v_shell] ran /bin/u_memoria_foreign pid=23 exit=-1 faulted=1
+veltrix> 
+mem
+PMM: total=523264 KiB used=12276 KiB free=510988 KiB (pages=127747/130816)
+SHM: objects=0 pages=0 | active procs=16 threads=16
+veltrix> 
+app launch /bin/u_prisma
+[vid] pop-ok
+[prisma] kdf2-ok
+[prisma] OK
+[v_shell] ran /bin/u_prisma pid=25 exit=0 faulted=0
+veltrix> 
+app launch /bin/u_prisma
+[vid] pop-ok
+[prisma] kdf2-ok
+[prisma] OK
+[v_shell] ran /bin/u_prisma pid=20 exit=0 faulted=0
+veltrix> 
+app launch /bin/u_prisma
+[prisma] host-kdf2-ok
+[vid] pop-ok
+[prisma] kdf2-ok
+[prisma] OK
+[v_shell] ran /bin/u_prisma pid=20 exit=0 faulted=0
+veltrix> 
+MEMORIA_OK

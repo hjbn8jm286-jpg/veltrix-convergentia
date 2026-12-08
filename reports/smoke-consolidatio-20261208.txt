@@ -1,0 +1,117 @@
+=== test_prisma_svc.py ===
+app launch /bin/u_prisma_svc_probe
+[prisma-svc-probe] ping-ok
+[prisma-svc-probe] stat-ok
+[prisma-svc-probe] replace-miss-ok
+[prisma-svc-probe] create-ok
+[prisma-svc-probe] read-ok
+[prisma-svc-probe] neg-subject-ok
+[prisma-svc-probe] replace-ok
+[prisma-svc-probe] read-replaced-ok
+[prisma-svc-probe] verify-ok
+[prisma-svc-probe] neg-badcap-ok
+[prisma-svc-probe] OK
+[v_shell] ran /bin/u_prisma_svc_probe pid=23 exit=0 faulted=0
+veltrix> 
+PRISMA_SVC_OK
+PASS test_prisma_svc.py
+=== test_prisma_portable.py ===
+app launch /bin/u_prisma_svc_probe
+[prisma-svc-probe] ping-ok
+[prisma-svc-probe] stat-ok
+[prisma-svc-probe] replace-miss-ok
+[prisma-svc-probe] create-ok
+[prisma-svc-probe] read-ok
+[prisma-svc-probe] neg-subject-ok
+[prisma-svc-probe] replace-ok
+[prisma-svc-probe] read-replaced-ok
+[prisma-svc-probe] verify-ok
+[prisma-svc-probe] neg-badcap-ok
+[prisma-svc-probe] OK
+[v_shell] ran /bin/u_prisma_svc_probe pid=23 exit=0 faulted=0
+veltrix> 
+app launch /bin/u_prisma_portable_probe
+[prisma-portable] ping-ok
+[prisma-portable] create-ok
+[prisma-portable] append-denied-ok
+[prisma-portable] grant-limited-ok
+[prisma-portable] grant-exceed-denied-ok
+[prisma-portable] grant-reader-ok
+[prisma-portable] grant-adder-ok
+[prisma-portable] reader-append-denied-ok
+[prisma-portable] append-ok
+[prisma-portable] reader-read-v2-ok
+[prisma-portable] revoke-ok
+[prisma-portable] revoked-read-denied-ok
+[prisma-portable] recover-ok
+[prisma-portable] recover-no-resurrect-ok
+[prisma-portable] OK
+[v_shell] ran /bin/u_prisma_portable_probe pid=24 exit=0 faulted=0
+veltrix> 
+PRISMA_PORTABLE_OK
+PASS test_prisma_portable.py
+=== test_unitas_prisma_client.py ===
+app launch /bin/u_unitas_prisma_client
+[unitas-prisma] ping-ok abi=4
+[unitas-prisma] create-ok payload
+[unitas-prisma] doc-read-ok prisma=1 backend=veltrix.prisma
+[unitas-prisma] replace-ok
+[unitas-prisma] doc-read-v2-ok
+[unitas-prisma] verify-ok
+[unitas-prisma] OK
+[v_shell] ran /bin/u_unitas_prisma_client pid=23 exit=0 faulted=0
+veltrix> 
+UNITAS_PRISMA_CLIENT_OK
+PASS test_unitas_prisma_client.py
+=== test_persona_svc.py ===
+app launch /bin/u_persona_svc_probe
+[persona-svc-probe] ping-ok
+[persona-svc-probe] stat-ok
+[persona-svc-probe] loop-ok
+[persona-svc-probe] resume-ok
+[persona-svc-probe] grant-allow-ok
+[persona-svc-probe] store-empty-deny-ok
+[persona-svc-probe] grant-put-ok
+[persona-svc-probe] store-query-allow-ok
+[persona-svc-probe] store-query-expired-ok
+[persona-svc-probe] grant-revoke-ok
+[persona-svc-probe] store-query-revoked-ok
+[persona-svc-probe] replay-allow-denied-ok
+[persona-svc-probe] revoke-none-ok
+[persona-svc-probe] neg-badcap-ok
+[persona-svc-probe] OK
+[v_shell] ran /bin/u_persona_svc_probe pid=23 exit=0 faulted=0
+veltrix> 
+app launch /bin/u_persona_revoke_cold_probe
+[persona-revoke-cold] cold-deny-ok
+[persona-revoke-cold] OK
+[v_shell] ran /bin/u_persona_revoke_cold_probe pid=23 exit=0 faulted=0
+veltrix> 
+PERSONA_SVC_OK
+PASS test_persona_svc.py
+=== test_unitas_persona_client.py ===
+app launch /bin/u_unitas_persona_client
+[unitas-persona] ping-ok abi=5
+[unitas-persona] loop-ok path=/data/unitas-persona.state
+[unitas-persona] resume-ok runtime=veltrix.persona
+[unitas-persona] grant-store-ok
+[unitas-persona] OK
+[v_shell] ran /bin/u_unitas_persona_client pid=23 exit=0 faulted=0
+veltrix> 
+UNITAS_PERSONA_CLIENT_OK
+PASS test_unitas_persona_client.py
+=== test_hub_svc.py ===
+app launch /bin/u_hub_svc_probe
+[hub-svc-probe] ping-ok
+[hub-svc-probe] stat-ok
+[hub-svc-probe] authority-ok host-mcp
+[hub-svc-probe] catalog-ok
+[hub-svc-probe] neg-nosys-ok
+[hub-svc-probe] task-cancel-nosys-ok
+[hub-svc-probe] task-resume-nosys-ok
+[hub-svc-probe] OK
+[v_shell] ran /bin/u_hub_svc_probe pid=23 exit=0 faulted=0
+veltrix> 
+HUB_SVC_OK
+PASS test_hub_svc.py
+SMOKE_OK

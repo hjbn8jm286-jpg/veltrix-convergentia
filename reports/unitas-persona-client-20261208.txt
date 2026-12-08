@@ -1,0 +1,8 @@
+app launch /bin/u_unitas_persona_client
+[unitas-persona] ping-ok abi=2
+[unitas-persona] loop-ok path=/data/unitas-persona.state
+[unitas-persona] resume-ok runtime=veltrix.persona
+[unitas-persona] OK
+[v_shell] ran /bin/u_unitas_persona_client pid=22 exit=0 faulted=0
+veltrix> 
+UNITAS_PERSONA_CLIENT_OK

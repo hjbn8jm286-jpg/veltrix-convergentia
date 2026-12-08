@@ -1,0 +1,33 @@
+app launch /bin/u_prisma_svc_probe
+[prisma-svc-probe] ping-ok
+[prisma-svc-probe] stat-ok
+[prisma-svc-probe] replace-miss-ok
+[prisma-svc-probe] create-ok
+[prisma-svc-probe] read-ok
+[prisma-svc-probe] neg-subject-ok
+[prisma-svc-probe] replace-ok
+[prisma-svc-probe] read-replaced-ok
+[prisma-svc-probe] verify-ok
+[prisma-svc-probe] neg-badcap-ok
+[prisma-svc-probe] OK
+[v_shell] ran /bin/u_prisma_svc_probe pid=23 exit=0 faulted=0
+veltrix> 
+app launch /bin/u_prisma_portable_probe
+[prisma-portable] ping-ok
+[prisma-portable] create-ok
+[prisma-portable] append-denied-ok
+[prisma-portable] grant-limited-ok
+[prisma-portable] grant-exceed-denied-ok
+[prisma-portable] grant-reader-ok
+[prisma-portable] grant-adder-ok
+[prisma-portable] reader-append-denied-ok
+[prisma-portable] append-ok
+[prisma-portable] reader-read-v2-ok
+[prisma-portable] revoke-ok
+[prisma-portable] revoked-read-denied-ok
+[prisma-portable] recover-ok
+[prisma-portable] recover-no-resurrect-ok
+[prisma-portable] OK
+[v_shell] ran /bin/u_prisma_portable_probe pid=24 exit=0 faulted=0
+veltrix> 
+PRISMA_PORTABLE_OK

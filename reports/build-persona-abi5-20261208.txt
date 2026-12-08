@@ -1,0 +1,2 @@
+   Compiling veltrix-user-apps v0.0.5 (/Users/dangzihao/Veltrix-Convergentia/Veltrix-Native/userspace/apps)
+    Finished `release` profile [optimized] target(s) in 1.61s
