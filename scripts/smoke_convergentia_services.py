@@ -4,7 +4,7 @@ import os
 import subprocess
 import sys
 
-SCRIPTS = os.path.expanduser("~/Veltrix-Convergentia/scripts")
+SCRIPTS = os.path.dirname(os.path.abspath(__file__))
 ORDER = [
     ("test_prisma_svc.py", "PRISMA_SVC_OK"),
     ("test_prisma_portable.py", "PRISMA_PORTABLE_OK"),

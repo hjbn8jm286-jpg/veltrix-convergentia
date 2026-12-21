@@ -1,24 +1,12 @@
 #!/usr/bin/env python3
 """Boot Convergentia and probe minimal veltrix.hub."""
-import os
-import sys
 
-ROOT = os.path.expanduser("~/Veltrix-Convergentia/Veltrix-Native")
-GUEST_SCRIPTS = os.path.expanduser("~/Veltrix-Universalis/vos-guest/scripts")
-sys.path.insert(0, GUEST_SCRIPTS)
-import test_horizon_e2e as h  # noqa: E402
+from guest_env import load_guest
 
-h.ROOT = ROOT
-h.BOOTFS = os.path.join(ROOT, "target", "disks", "bootfs.img")
-h.ESP_SRC = os.path.join(ROOT, "esp")
-h.WORK = os.path.join(ROOT, "target", "hub-svc")
-os.makedirs(h.WORK, exist_ok=True)
+h = load_guest()
 
 
 def main():
-    disk = os.path.join(h.WORK, "data-hub-svc.img")
-    if os.path.exists(disk):
-        os.remove(disk)
     disk = h.fresh_disk("hub-svc")
     vm = h.Vm("hub-svc", h.spawn_vm("hub-svc", disk, with_sound=False, mac="52:54:00:dd:00:45"))
     try:
