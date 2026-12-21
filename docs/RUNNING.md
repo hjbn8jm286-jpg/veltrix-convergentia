@@ -21,3 +21,24 @@ With no override, the runner checks `Veltrix-Native/` inside this repository,
 then the sibling checkout, then the historical home directory layout.
 `LIGHT_FED_PARTIAL` means the local diagnostic ran with limited federation
 capabilities. It does not certify an online federation.
+
+## Local two-node federation
+
+The default check boots a new disk with no identity. To verify live delivery,
+use the updated Native checkout and a local [Foedus](https://github.com/hjbn8jm286-jpg/veltrix-foedus)
+checkout. Use the Foedus Python environment with its test dependencies and have
+`nats-server` and `openssl` on PATH. After building the Horizon image above, run
+
+```bash
+export VF_FED_ROOT="$(cd ../veltrix-foedus && pwd)"
+(cd "$VF_FED_ROOT/vault-sidecar" && cargo build --locked --release)
+(cd "$VELTRIX_NATIVE_ROOT" && cargo build --locked --release -p veltrix-tls --target aarch64-apple-darwin --example tls13_gateway)
+python3 -B scripts/test_light_surfaces.py --online
+```
+
+Build the gateway and guest in the same checkout so they use matching test
+certificates. The suite needs loopback port 18443. It uses two temporary HTTP
+nodes, NATS, a separate recipient process and a guest that reboots with its test
+disk. Look for `FEDERATION_E2E_OK`. The fresh disk can still report
+`LIGHT_FED_PARTIAL` before configuration. MLS remains a separate unsupported
+capability.
